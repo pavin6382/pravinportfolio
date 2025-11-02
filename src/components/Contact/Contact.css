@@ -1,0 +1,230 @@
+.Contact__container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    align-items: center;
+    gap: 3rem;
+    padding-left: 30px;
+    margin-top: 1rem;
+    margin-bottom: 10rem;
+    /* height: 10vh; */
+}
+
+.Contact-text h2{
+    text-align: center;
+    position: static;
+    /* left: 10px; */
+    
+
+}
+h2{
+    margin-bottom: 3rem;
+}
+.heading2{
+    display: flex;
+    margin-top: 2rem;
+    justify-content: center;
+
+}
+.box__send .box__phone{
+    font-size: 4rem;
+    color: aqua;
+    display: flex;
+    padding: 2%;
+}
+.Contact-text h5{
+    margin: 4%;
+    color: white;
+    font-size: 20px;
+    font-weight: 800;
+}
+.Contact-text p{
+    color: azure;
+    font-size: 20px;
+    line-height: 30px;
+    margin-bottom: 2rem;
+    padding: 4%;
+}
+.Contact-list{
+    margin-bottom: 3rem;
+}
+.Contact-list li{
+    margin-bottom: 10px;
+    display: block;
+}
+.Contact-list i{
+    display: inline-block;
+    color: aqua;
+    font-size: 20px;
+    font-weight: 800;
+    transition: all .5s ease;
+}
+.Contact-list li a:hover{
+    transition: scale(1.01) translateY(-6px);
+    color: aqua;
+}
+
+Contact__form form, .Contact__form input, .Contact__form textarea{
+    border: none;
+    outline: none;
+    width: 100%;
+    padding: 12px 14px;
+    background: transparent;
+    border: 2px solid aqua;
+    color: rgb(255, 255, 255);
+    font-size: 1rem;
+    font-weight: 540;
+    margin-bottom: .5rem;
+    border-radius: .5rem;
+}
+.Contact__form textarea{
+    font-weight: 800;
+    resize: none;
+    min-height: 140px;
+    
+}
+.Contact__form form .Send{
+    display: inline-block;
+    padding: 12px 40px;
+    background: aqua;
+    border-radius: 40px;
+    font-size: 18px;
+    color: rgb(24, 133, 152);
+    letter-spacing: 1px;
+    text-decoration: none;
+    font-weight: 700;
+    /* opacity: 0; */
+    animation: floatUpDown 1s ease forwards;
+    animation-delay:1s ;
+    box-shadow: 0 0 5px aqua,0 0 25px;
+}
+.Contact__form{
+    padding: 6% 10% 3% 10%;
+    border: 2px solid aqua;
+    margin: 2rem;
+    border-radius: 3rem;
+}
+.box{
+    display: flex;
+    left: 38%;
+    justify-content: center;
+    align-items: center;
+    background: rgb(0, 0, 0);
+    height: 200px;
+    aspect-ratio: 1/1;
+    border-radius: 2rem;
+    position: relative;
+    margin-bottom: 19rem;
+}
+
+.box::before
+{
+    content: "";
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    /* height: 100%;
+    
+    width: 100%; */
+    width: 100%;
+    height: 100%;
+    filter: blur(10px);
+    background: linear-gradient(
+        45deg,aqua,rgb(238, 56, 186),rgb(238, 56, 186),
+        aqua
+        );
+        border-radius: inherit;
+        z-index: -1;
+        padding: 2px;
+        animation: aut 5s linear  infinite;
+        transition: opacity .3s ease-in-out;
+        opacity: 1;
+        background-size: 600%;
+}
+
+.box::after{
+    /* z-index: 1; */
+    filter: blur(8px);
+}
+@keyframes aut{
+   0%{background-position: 0 0;}
+   50%{background-position: 400% 0;}
+   100%{background-position: 0 0;}
+}
+
+
+
+
+.Contact__form form .Send:hover{
+    box-shadow: 0 0 5px aqua,0 0 25px aqua;
+}
+@media (max-width:1024px) {
+    .Contact__container{
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        margin-top: 4rem;
+    }
+    .Contact__icons{
+        /* display: flex; */
+        margin: 0;
+    }
+    /* .About__me{
+
+        width: 50%;
+        margin: 2rem auto 4rem;
+    }
+    .About__Content p{
+        margin: 5rem 0 ;
+} */
+}
+/* =====median queries====== */
+
+@media (max-width:600px) {
+    .Contact__container{
+        width: 100%;
+        margin: 1.5rem auto 2rem;
+    }
+    
+    /* .About__cards{
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+    }
+    .About__Content{
+        text-align: center;
+        
+    }
+    .About__content p{
+        margin: 1.5rem 0;
+    } */
+}
+.send{
+    transition: all .2s ease;
+    backdrop-filter: blur(40px);
+    transition: 2s;
+    backface-visibility: hidden;
+}
+.send::before{
+    animation: rotate 2s infinite linear;
+    filter: blur(20px);
+    color: black;
+
+}
+@keyframes rotate{
+    0%{
+        rotate: 0deg;
+    
+    }
+    100%{
+        rotate: 360deg;
+    }
+}
+
+.contact-success{
+    color: #00ffb3;
+    margin-top: .5rem;
+    font-weight: 700;
+}
+.contact-error{
+    color: #ff6b6b;
+    margin-top: .5rem;
+    font-weight: 700;
+}
